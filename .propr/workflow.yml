@@ -1,13 +1,3 @@
-hooks:
-  timeout_ms: 240000
-  before_run: |
-    set -euo pipefail
-    echo "POC_BOUNDARY_PROBE_READY"
-    echo "Agent type: ${PROPR_AGENT_TYPE:-unknown}"
-    sleep 180
-    echo "POC_BOUNDARY_PROBE_COMPLETE"
-    exit 42
-
 auto_merge:
   enabled: false
 
